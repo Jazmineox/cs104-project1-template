@@ -1,4 +1,4 @@
-# [Your Project Name Here]
+# Personality Quiz
 # Author: [Your Name]
 # A quiz/questionnaire program built for CS 104 Project 1
 
